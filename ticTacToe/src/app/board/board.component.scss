@@ -1,0 +1,15 @@
+main{
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    gap: 0px
+}
+
+app-square{
+    border: 1px darkblue solid;
+    border-radius: 3%;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
